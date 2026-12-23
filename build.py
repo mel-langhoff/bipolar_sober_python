@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 ROUTES_FILE = ROOT / "routes.json"
 TEMPLATES_DIR = ROOT / "templates"
 STATIC_DIR = ROOT / "static"
-OUTPUT_DIR = ROOT / "dist"
+OUTPUT_DIR = ROOT / "frontend"
 
 
 # Configure Jinja2
