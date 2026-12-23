@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}IOP Week {{ week_label }} | Bipolar Sober{% endblock %}
+{% block content %}
+
+
+
+<main class="iop-page iop-week-page">
+
+  <!-- HERO -->
+  <section class="iop-hero">
+
+    <div class="iop-hero-content">
+
+      <p class="iop-eyebrow">
+        BIPOLAR SOBER / PERSPECTIVES / IOP /
+        WEEK {{ week_label }}
+      </p>
+
+      <h1>
+        <span>WEEK</span>
+        <span>{{ week_label }}.</span>
+      </h1>
+    </div>
+
+  </section>
+
+
+
+
+  <!-- ORIGINAL ESSAYS -->
+  <section class="iop-library">
+
+    <div class="iop-inner">
+
+      <p class="iop-number">
+        WEEK {{ week_label }} / ESSAYS
+      </p>
+
+
+      <div class="iop-essay-collection">
+
+        {% include "iop_essays/weeks/_week_" ~ week_label ~ ".html" %}
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- NAVIGATION -->
+  <section class="iop-ending">
+
+    <p>
+      THE ORIGINAL WORDS MATTER.
+    </p>
+
+    <h2>
+      KEEP<br>
+      READING.
+    </h2>
+
+    <a href="/perspectives/essays/iop" class="iop-back-link">← ALL TWELVE WEEKS</a>
+
+  </section>
+
+</main>
+
+{% endblock %}

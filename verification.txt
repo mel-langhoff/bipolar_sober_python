@@ -1,0 +1,10 @@
+105 templates compiled with Jinja2 StrictUndefined.
+104 route entries rendered successfully.
+104 unique URLs.
+No remaining Rails ERB tags in rendered pages.
+Unresolved internal links (path: example origins):
+None
+
+182 image paths referenced; source image files not supplied.
+Image assets and browser visual checks pending.
+Run your own build/preview once images are copied.

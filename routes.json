@@ -1,0 +1,546 @@
+[
+  {
+    "url": "/",
+    "template": "home/index.html",
+    "context": {}
+  },
+  {
+    "url": "/dear-journal",
+    "template": "home/dear_journal.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar",
+    "template": "bipolar/index.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction",
+    "template": "addiction/index.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox",
+    "template": "toolbox/index.html",
+    "context": {}
+  },
+  {
+    "url": "/perspectives",
+    "template": "perspectives/index.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality",
+    "template": "spirituality/index.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/anger",
+    "template": "bipolar_topics/anger.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/mania",
+    "template": "bipolar_topics/mania.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/depression",
+    "template": "bipolar_topics/depression.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/mixed_episodes",
+    "template": "bipolar_topics/mixed_episodes.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/impulsivity",
+    "template": "bipolar_topics/impulsivity.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/psychosis",
+    "template": "bipolar_topics/psychosis.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/medications",
+    "template": "bipolar_topics/medications.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/mood-swings",
+    "template": "bipolar_topics/mood_swings.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives",
+    "template": "bipolar_perspectives/index.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/buddhism",
+    "template": "bipolar_perspectives/buddhism.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/hinduism",
+    "template": "bipolar_perspectives/hinduism.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/stoicism",
+    "template": "bipolar_perspectives/stoicism.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/cbt",
+    "template": "bipolar_perspectives/cbt.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/dbt",
+    "template": "bipolar_perspectives/dbt.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/ifs",
+    "template": "bipolar_perspectives/ifs.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/the-big-picture",
+    "template": "bipolar_perspectives/the_big_picture.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/taoism",
+    "template": "bipolar_perspectives/taoism.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/paganism",
+    "template": "bipolar_perspectives/paganism.html",
+    "context": {}
+  },
+  {
+    "url": "/bipolar/perspectives/shinto",
+    "template": "bipolar_perspectives/shinto.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives",
+    "template": "addiction_topics/perspectives.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/what-am-i-escaping",
+    "template": "addiction_topics/what_am_i_escaping.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/triggers",
+    "template": "addiction_topics/triggers.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/impulsivity",
+    "template": "addiction_topics/impulsivity.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/bipolar",
+    "template": "addiction_topics/bipolar.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/cravings",
+    "template": "addiction_topics/cravings.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/shame",
+    "template": "addiction_topics/shame.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/buddhism",
+    "template": "addiction_perspectives/buddhism.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/hinduism",
+    "template": "addiction_perspectives/hinduism.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/stoicism",
+    "template": "addiction_perspectives/stoicism.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/cbt",
+    "template": "addiction_perspectives/cbt.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/dbt",
+    "template": "addiction_perspectives/dbt.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/ifs",
+    "template": "addiction_perspectives/ifs.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/big-picture",
+    "template": "addiction_perspectives/big_picture.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/shinto",
+    "template": "addiction_perspectives/shinto.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/paganism",
+    "template": "addiction_perspectives/paganism.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/perspectives/taoism",
+    "template": "addiction_perspectives/taoism.html",
+    "context": {}
+  },
+  {
+    "url": "/perspectives/essays/iop",
+    "template": "iop_essays/index.html",
+    "context": {}
+  },
+  {
+    "url": "/perspectives/essays/iop/week/1",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "01"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/2",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "02"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/3",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "03"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/4",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "04"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/5",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "05"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/6",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "06"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/7",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "07"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/8",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "08"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/9",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "09"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/10",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "10"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/11",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "11"
+    }
+  },
+  {
+    "url": "/perspectives/essays/iop/week/12",
+    "template": "iop_essays/show.html",
+    "context": {
+      "week_label": "12"
+    }
+  },
+  {
+    "url": "/toolbox/so-you-want-to-drink",
+    "template": "toolbox/so_you_want_to_drink.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/essays",
+    "template": "toolbox_topics/essays.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans",
+    "template": "toolbox_topics/relapse_plans.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/sciatica",
+    "template": "toolbox_topics/sciatica.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/others",
+    "template": "toolbox_topics/others.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/jobs",
+    "template": "toolbox_topics/jobs.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/cognitive-distortions",
+    "template": "toolbox_topics/cognitive_distortions.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/ifs",
+    "template": "toolbox_topics/ifs.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/adhd",
+    "template": "toolbox_topics/adhd.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/stigma",
+    "template": "toolbox_topics/stigma.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality/buddhism",
+    "template": "spirituality_topics/buddhism.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality/hinduism",
+    "template": "spirituality_topics/hinduism.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality/mixing-traditions",
+    "template": "spirituality_topics/mixing_traditions.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality/my-spirituality",
+    "template": "spirituality_topics/my_spirituality.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality/shinto",
+    "template": "spirituality_topics/shinto.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality/paganism",
+    "template": "spirituality_topics/paganism.html",
+    "context": {}
+  },
+  {
+    "url": "/spirituality/taoism",
+    "template": "spirituality_topics/taoism.html",
+    "context": {}
+  },
+  {
+    "url": "/perspectives/reflections",
+    "template": "perspectives_topics/reflections.html",
+    "context": {}
+  },
+  {
+    "url": "/perspectives/books",
+    "template": "perspectives_topics/books.html",
+    "context": {}
+  },
+  {
+    "url": "/perspectives/quotes",
+    "template": "perspectives_topics/quotes.html",
+    "context": {}
+  },
+  {
+    "url": "/perspectives/on-the-inside",
+    "template": "perspectives_topics/inside.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/first-dui",
+    "template": "addiction_perspectives/first_dui.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/third-dui",
+    "template": "addiction_perspectives/third_dui.html",
+    "context": {}
+  },
+  {
+    "url": "/addiction/press-send",
+    "template": "addiction_perspectives/press_send.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/play-the-tape-forward",
+    "template": "toolbox_tools/play_the_tape_forward.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/ten-ten-ten",
+    "template": "toolbox_tools/ten_ten_ten.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/when-you-dont-trust-your-mood",
+    "template": "toolbox_tools/when_you_dont_trust_your_mood.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/after-you-fuck-up",
+    "template": "toolbox_tools/after_you_fuck_up.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/bare-minimum-day",
+    "template": "toolbox_tools/bare_minimum_day.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/time-capsule",
+    "template": "toolbox_tools/time_capsule.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/are-you-the-fucking-oracle",
+    "template": "toolbox_tools/are_you_the_fucking_oracle.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/asking-for-help",
+    "template": "toolbox_tools/asking_for_help.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/let-creativity-in",
+    "template": "toolbox_tools/let_creativity_in.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/whats-your-fucking-normal",
+    "template": "toolbox_tools/whats_your_fucking_normal.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/urgent-according-to-who",
+    "template": "toolbox_tools/urgent_according_to_who.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/dont-poke-the-bipolar-bear",
+    "template": "toolbox_tools/dont_poke_the_bipolar_bear.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/who-am-i-without-it",
+    "template": "toolbox_tools/who_am_i_without_it.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/mania",
+    "template": "relapse_plans/mania.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/depression",
+    "template": "relapse_plans/depression.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/mixed-symptoms",
+    "template": "relapse_plans/mixed_symptoms.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/impulsivity",
+    "template": "relapse_plans/impulsivity.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/chronic-pain",
+    "template": "relapse_plans/chronic_pain.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/boredom",
+    "template": "relapse_plans/boredom.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/anger",
+    "template": "relapse_plans/anger.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/loneliness",
+    "template": "relapse_plans/loneliness.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/social-pressure",
+    "template": "relapse_plans/social_pressure.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/relapse-plans/after-drinking",
+    "template": "relapse_plans/after_drinking.html",
+    "context": {}
+  },
+  {
+    "url": "/iop_essays/index",
+    "template": "iop_essays/index.html",
+    "context": {}
+  }
+]

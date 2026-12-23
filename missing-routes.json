@@ -1,0 +1,12 @@
+[
+  {
+    "url": "/sobriety",
+    "template": "sobriety/index.html",
+    "context": {}
+  },
+  {
+    "url": "/toolbox/press-pause",
+    "template": "toolbox_tools/press_pause.html",
+    "context": {}
+  }
+]
